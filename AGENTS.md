@@ -72,4 +72,4 @@ ruff check src tests
 
 ## License
 
-Not chosen yet — do not add a LICENSE file without owner decision; see `docs/DECISIONS.md`.
+Project license: **GPL-3.0-or-later** (`LICENSE`). Planned dependencies vs GPL — see `docs/DECISIONS.md`.

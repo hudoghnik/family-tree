@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=69", "wheel"]
+requires = ["setuptools>=69,<77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,12 +8,18 @@ version = "0.0.0"
 description = "Offline family-tree desktop app with predictable print output (by Stas)"
 readme = "README.md"
 requires-python = ">=3.12"
-license = { text = "License TBD — see docs/DECISIONS.md" }
+license = { text = "GPL-3.0-or-later" }
 authors = [{ name = "Stas" }]
+classifiers = [
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+]
 dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.setuptools]
+license-files = ["LICENSE"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
