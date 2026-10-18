@@ -1,0 +1,800 @@
+0 HEAD
+1 SOUR GENEALOGY_TEST
+2 NAME make_family.py
+2 VERS 1.0
+1 DEST ANY
+1 DATE 18 OCT 2026
+1 SUBM @SUB1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG Russian
+0 @SUB1@ SUBM
+1 NAME Тест
+0 @I1@ INDI
+1 NAME Аристарх Феоктистович /Кондратьев-Белозерский/
+2 GIVN Аристарх Феоктистович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 12 MAR 1898
+2 PLAC Тверь
+1 DEAT
+2 DATE 4 NOV 1972
+1 FAMS @F1@
+1 OBJE @M1@
+0 @I2@ INDI
+1 NAME Евпраксия Никодимовна /Кондратьева-Белозерская/
+2 GIVN Евпраксия Никодимовна
+2 SURN Кондратьева-Белозерская
+1 NAME Евпраксия Никодимовна /Преображенская/
+2 TYPE maiden
+2 GIVN Евпраксия Никодимовна
+2 SURN Преображенская
+1 SEX F
+1 BIRT
+2 DATE 2 FEB 1901
+2 PLAC Кашин
+1 DEAT
+2 DATE 19 JAN 1985
+1 FAMS @F1@
+1 OBJE @M2@
+0 @I3@ INDI
+1 NAME Ипполит Варфоломеевич /Вознесенский/
+2 GIVN Ипполит Варфоломеевич
+2 SURN Вознесенский
+1 SEX M
+1 BIRT
+2 DATE 30 AUG 1895
+2 PLAC Ярославль
+1 DEAT
+2 DATE 11 MAY 1966
+1 FAMS @F2@
+1 OBJE @M3@
+0 @I4@ INDI
+1 NAME Агриппина Мефодиевна /Вознесенская/
+2 GIVN Агриппина Мефодиевна
+2 SURN Вознесенская
+1 NAME Агриппина Мефодиевна /Красносельская/
+2 TYPE maiden
+2 GIVN Агриппина Мефодиевна
+2 SURN Красносельская
+1 SEX F
+1 BIRT
+2 DATE 7 DEC 1899
+2 PLAC Углич
+1 DEAT
+2 DATE 3 OCT 1979
+1 FAMS @F2@
+1 OBJE @M4@
+0 @I5@ INDI
+1 NAME Всеволод Аристархович /Кондратьев-Белозерский/
+2 GIVN Всеволод Аристархович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 14 APR 1925
+2 PLAC Тверь
+1 DEAT
+2 DATE 22 JUN 1998
+1 FAMC @F1@
+2 PEDI birth
+1 FAMS @F3@
+1 OBJE @M5@
+0 @I6@ INDI
+1 NAME Ангелина Аристарховна /Святополк-Мирская/
+2 GIVN Ангелина Аристарховна
+2 SURN Святополк-Мирская
+1 NAME Ангелина Аристарховна /Кондратьева-Белозерская/
+2 TYPE maiden
+2 GIVN Ангелина Аристарховна
+2 SURN Кондратьева-Белозерская
+1 SEX F
+1 BIRT
+2 DATE 9 SEP 1928
+2 PLAC Тверь
+1 DEAT
+2 DATE 15 FEB 2010
+1 FAMC @F1@
+2 PEDI birth
+1 FAMS @F4@
+1 OBJE @M6@
+0 @I7@ INDI
+1 NAME Мстислав Аристархович /Кондратьев-Белозерский/
+2 GIVN Мстислав Аристархович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 21 JAN 1931
+2 PLAC Тверь
+1 DEAT
+2 DATE 8 AUG 2005
+1 FAMC @F1@
+2 PEDI birth
+1 FAMS @F5@
+1 FAMS @F6@
+1 OBJE @M7@
+0 @I8@ INDI
+1 NAME Серафима Ипполитовна /Кондратьева-Белозерская/
+2 GIVN Серафима Ипполитовна
+2 SURN Кондратьева-Белозерская
+1 NAME Серафима Ипполитовна /Вознесенская/
+2 TYPE maiden
+2 GIVN Серафима Ипполитовна
+2 SURN Вознесенская
+1 SEX F
+1 BIRT
+2 DATE 5 JUN 1927
+2 PLAC Ярославль
+1 DEAT
+2 DATE 27 MAR 2012
+1 FAMC @F2@
+2 PEDI birth
+1 FAMS @F3@
+1 OBJE @M8@
+0 @I9@ INDI
+1 NAME Евграф Ипполитович /Вознесенский/
+2 GIVN Евграф Ипполитович
+2 SURN Вознесенский
+1 SEX M
+1 BIRT
+2 DATE 17 NOV 1930
+2 PLAC Ярославль
+1 DEAT
+2 DATE 2 JAN 2001
+1 FAMC @F2@
+2 PEDI birth
+1 FAMS @F7@
+1 OBJE @M9@
+0 @I10@ INDI
+1 NAME Вячеслав Онуфриевич /Святополк-Мирский/
+2 GIVN Вячеслав Онуфриевич
+2 SURN Святополк-Мирский
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1926
+2 PLAC Новгород
+1 DEAT
+2 DATE 30 DEC 1994
+1 FAMS @F4@
+1 OBJE @M10@
+0 @I11@ INDI
+1 NAME Людмила Порфирьевна /Кондратьева-Белозерская/
+2 GIVN Людмила Порфирьевна
+2 SURN Кондратьева-Белозерская
+1 NAME Людмила Порфирьевна /Звенигородская/
+2 TYPE maiden
+2 GIVN Людмила Порфирьевна
+2 SURN Звенигородская
+1 SEX F
+1 BIRT
+2 DATE 19 JUL 1933
+2 PLAC Ржев
+1 DEAT
+2 DATE 6 MAY 1962
+1 FAMS @F5@
+1 OBJE @M11@
+0 @I12@ INDI
+1 NAME Анастасия Елисеевна /Кондратьева-Белозерская/
+2 GIVN Анастасия Елисеевна
+2 SURN Кондратьева-Белозерская
+1 NAME Анастасия Елисеевна /Троекурова/
+2 TYPE maiden
+2 GIVN Анастасия Елисеевна
+2 SURN Троекурова
+1 SEX F
+1 BIRT
+2 DATE 28 OCT 1940
+2 PLAC Торжок
+1 FAMS @F6@
+1 OBJE @M12@
+0 @I13@ INDI
+1 NAME Евдокия Ферапонтовна /Вознесенская/
+2 GIVN Евдокия Ферапонтовна
+2 SURN Вознесенская
+1 NAME Евдокия Ферапонтовна /Ростопчина/
+2 TYPE maiden
+2 GIVN Евдокия Ферапонтовна
+2 SURN Ростопчина
+1 SEX F
+1 BIRT
+2 DATE 1 APR 1932
+2 PLAC Рыбинск
+1 DEAT
+2 DATE 9 SEP 2008
+1 FAMS @F7@
+1 OBJE @M13@
+0 @I14@ INDI
+1 NAME Ярослав Всеволодович /Кондратьев-Белозерский/
+2 GIVN Ярослав Всеволодович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 25 DEC 1950
+2 PLAC Тверь
+1 FAMC @F3@
+2 PEDI birth
+1 FAMS @F8@
+1 OBJE @M14@
+0 @I15@ INDI
+1 NAME Ксения Всеволодовна /Ржевская-Оболенская/
+2 GIVN Ксения Всеволодовна
+2 SURN Ржевская-Оболенская
+1 NAME Ксения Всеволодовна /Кондратьева-Белозерская/
+2 TYPE maiden
+2 GIVN Ксения Всеволодовна
+2 SURN Кондратьева-Белозерская
+1 SEX F
+1 BIRT
+2 DATE 13 MAY 1953
+2 PLAC Тверь
+1 FAMC @F3@
+2 PEDI birth
+1 FAMS @F9@
+1 OBJE @M15@
+0 @I16@ INDI
+1 NAME Константин Вячеславович /Святополк-Мирский/
+2 GIVN Константин Вячеславович
+2 SURN Святополк-Мирский
+1 SEX M
+1 BIRT
+2 DATE 8 FEB 1955
+2 PLAC Новгород
+1 FAMC @F4@
+2 PEDI birth
+1 FAMS @F10@
+1 OBJE @M16@
+0 @I17@ INDI
+1 NAME Изабелла Вячеславовна /Святополк-Мирская/
+2 GIVN Изабелла Вячеславовна
+2 SURN Святополк-Мирская
+1 SEX F
+1 BIRT
+2 DATE 22 AUG 1958
+2 PLAC Новгород
+1 FAMC @F4@
+2 PEDI birth
+1 OBJE @M17@
+0 @I18@ INDI
+1 NAME Ростислав Мстиславович /Кондратьев-Белозерский/
+2 GIVN Ростислав Мстиславович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 4 JAN 1956
+2 PLAC Тверь
+1 DEAT
+2 DATE 10 OCT 2019
+1 FAMC @F5@
+2 PEDI birth
+1 OBJE @M18@
+0 @I19@ INDI
+1 NAME Варвара Мстиславовна /Кондратьева-Белозерская/
+2 GIVN Варвара Мстиславовна
+2 SURN Кондратьева-Белозерская
+1 SEX F
+1 BIRT
+2 DATE 16 JUN 1959
+2 PLAC Тверь
+1 FAMC @F5@
+2 PEDI birth
+1 OBJE @M19@
+0 @I20@ INDI
+1 NAME Святослав Мстиславович /Кондратьев-Белозерский/
+2 GIVN Святослав Мстиславович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 11 NOV 1966
+2 PLAC Торжок
+1 FAMC @F6@
+2 PEDI birth
+1 FAMS @F11@
+1 OBJE @M20@
+0 @I21@ INDI
+1 NAME Мирослава Мстиславовна /Кондратьева-Белозерская/
+2 GIVN Мирослава Мстиславовна
+2 SURN Кондратьева-Белозерская
+1 SEX F
+1 BIRT
+2 DATE 29 MAR 1969
+2 PLAC Торжок
+1 FAMC @F6@
+2 PEDI birth
+1 OBJE @M21@
+0 @I22@ INDI
+1 NAME Феофан Евграфович /Вознесенский/
+2 GIVN Феофан Евграфович
+2 SURN Вознесенский
+1 SEX M
+1 BIRT
+2 DATE 7 JUL 1958
+2 PLAC Рыбинск
+1 FAMC @F7@
+2 PEDI birth
+1 FAMS @F12@
+1 OBJE @M22@
+0 @I23@ INDI
+1 NAME Ольга Феликсовна /Кондратьева-Белозерская/
+2 GIVN Ольга Феликсовна
+2 SURN Кондратьева-Белозерская
+1 NAME Ольга Феликсовна /Голенищева-Кутузова/
+2 TYPE maiden
+2 GIVN Ольга Феликсовна
+2 SURN Голенищева-Кутузова
+1 SEX F
+1 BIRT
+2 DATE 18 SEP 1953
+2 PLAC Москва
+1 FAMS @F8@
+1 OBJE @M23@
+0 @I24@ INDI
+1 NAME Георгий Аполлинариевич /Ржевский-Оболенский/
+2 GIVN Георгий Аполлинариевич
+2 SURN Ржевский-Оболенский
+1 SEX M
+1 BIRT
+2 DATE 2 MAY 1950
+2 PLAC Санкт-Петербург
+1 FAMS @F9@
+1 OBJE @M24@
+0 @I25@ INDI
+1 NAME Елизавета Тимофеевна /Святополк-Мирская/
+2 GIVN Елизавета Тимофеевна
+2 SURN Святополк-Мирская
+1 NAME Елизавета Тимофеевна /Шереметева/
+2 TYPE maiden
+2 GIVN Елизавета Тимофеевна
+2 SURN Шереметева
+1 SEX F
+1 BIRT
+2 DATE 14 OCT 1957
+2 PLAC Псков
+1 FAMS @F10@
+1 OBJE @M25@
+0 @I26@ INDI
+1 NAME Валентина Ильинична /Кондратьева-Белозерская/
+2 GIVN Валентина Ильинична
+2 SURN Кондратьева-Белозерская
+1 NAME Валентина Ильинична /Нарышкина/
+2 TYPE maiden
+2 GIVN Валентина Ильинична
+2 SURN Нарышкина
+1 SEX F
+1 BIRT
+2 DATE 6 DEC 1968
+2 PLAC Калинин
+1 FAMS @F11@
+1 OBJE @M26@
+0 @I27@ INDI
+1 NAME Пелагея Савельевна /Вознесенская/
+2 GIVN Пелагея Савельевна
+2 SURN Вознесенская
+1 NAME Пелагея Савельевна /Долгорукова/
+2 TYPE maiden
+2 GIVN Пелагея Савельевна
+2 SURN Долгорукова
+1 SEX F
+1 BIRT
+2 DATE 20 JAN 1960
+2 PLAC Кострома
+1 FAMS @F12@
+1 OBJE @M27@
+0 @I28@ INDI
+1 NAME Станислав Ярославович /Кондратьев-Белозерский/
+2 GIVN Станислав Ярославович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 3 FEB 1978
+2 PLAC Калинин
+1 FAMC @F8@
+2 PEDI birth
+1 FAMS @F13@
+1 OBJE @M28@
+0 @I29@ INDI
+1 NAME Александра Ярославовна /Кондратьева-Белозерская/
+2 GIVN Александра Ярославовна
+2 SURN Кондратьева-Белозерская
+1 SEX F
+1 BIRT
+2 DATE 12 AUG 1982
+2 PLAC Калинин
+1 FAMC @F8@
+2 PEDI birth
+1 OBJE @M29@
+0 @I30@ INDI
+1 NAME Тимофей Ярославович /Кондратьев-Белозерский/
+2 GIVN Тимофей Ярославович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 27 APR 1985
+2 PLAC Вологда
+1 ADOP
+2 DATE 1986
+2 FAMC @F8@
+3 ADOP BOTH
+1 FAMC @F8@
+2 PEDI adopted
+1 OBJE @M30@
+0 @I31@ INDI
+1 NAME Василиса Георгиевна /Шуйская-Ростовская/
+2 GIVN Василиса Георгиевна
+2 SURN Шуйская-Ростовская
+1 NAME Василиса Георгиевна /Ржевская-Оболенская/
+2 TYPE maiden
+2 GIVN Василиса Георгиевна
+2 SURN Ржевская-Оболенская
+1 SEX F
+1 BIRT
+2 DATE 9 NOV 1980
+2 PLAC Ленинград
+1 FAMC @F9@
+2 PEDI birth
+1 FAMS @F14@
+1 OBJE @M31@
+0 @I32@ INDI
+1 NAME Платон Константинович /Святополк-Мирский/
+2 GIVN Платон Константинович
+2 SURN Святополк-Мирский
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1984
+2 PLAC Новгород
+1 FAMC @F10@
+2 PEDI birth
+1 OBJE @M32@
+0 @I33@ INDI
+1 NAME Лев Святославович /Кондратьев-Белозерский/
+2 GIVN Лев Святославович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 1 JUL 1995
+2 PLAC Тверь
+1 FAMC @F11@
+2 PEDI birth
+1 OBJE @M33@
+0 @I34@ INDI
+1 NAME Аглая Феофановна /Вознесенская/
+2 GIVN Аглая Феофановна
+2 SURN Вознесенская
+1 SEX F
+1 BIRT
+2 DATE 24 FEB 1987
+2 PLAC Рыбинск
+1 FAMC @F12@
+2 PEDI birth
+1 OBJE @M34@
+0 @I35@ INDI
+1 NAME Маргарита Эдуардовна /Кондратьева-Белозерская/
+2 GIVN Маргарита Эдуардовна
+2 SURN Кондратьева-Белозерская
+1 NAME Маргарита Эдуардовна /Трубецкая/
+2 TYPE maiden
+2 GIVN Маргарита Эдуардовна
+2 SURN Трубецкая
+1 SEX F
+1 BIRT
+2 DATE 30 JUN 1981
+2 PLAC Москва
+1 FAMS @F13@
+1 OBJE @M35@
+0 @I36@ INDI
+1 NAME Матвей Станиславович /Кондратьев-Белозерский/
+2 GIVN Матвей Станиславович
+2 SURN Кондратьев-Белозерский
+1 SEX M
+1 BIRT
+2 DATE 19 SEP 2008
+2 PLAC Тверь
+1 FAMC @F13@
+2 PEDI birth
+1 OBJE @M36@
+0 @I37@ INDI
+1 NAME Злата Станиславовна /Кондратьева-Белозерская/
+2 GIVN Злата Станиславовна
+2 SURN Кондратьева-Белозерская
+1 SEX F
+1 BIRT
+2 DATE 5 DEC 2012
+2 PLAC Тверь
+1 FAMC @F13@
+2 PEDI birth
+1 OBJE @M37@
+0 @I38@ INDI
+1 NAME Арсений Всеволодович /Шуйский-Ростовский/
+2 GIVN Арсений Всеволодович
+2 SURN Шуйский-Ростовский
+1 SEX M
+1 BIRT
+2 DATE 11 JAN 1978
+2 PLAC Владимир
+1 FAMS @F14@
+1 OBJE @M38@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 MARR
+2 DATE 1923
+1 CHIL @I5@
+1 CHIL @I6@
+1 CHIL @I7@
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 MARR
+2 DATE 1924
+1 CHIL @I8@
+1 CHIL @I9@
+0 @F3@ FAM
+1 HUSB @I5@
+1 WIFE @I8@
+1 MARR
+2 DATE 1949
+1 CHIL @I14@
+1 CHIL @I15@
+0 @F4@ FAM
+1 HUSB @I10@
+1 WIFE @I6@
+1 MARR
+2 DATE 1953
+1 CHIL @I16@
+1 CHIL @I17@
+0 @F5@ FAM
+1 HUSB @I7@
+1 WIFE @I11@
+1 MARR
+2 DATE 1955
+1 CHIL @I18@
+1 CHIL @I19@
+0 @F6@ FAM
+1 HUSB @I7@
+1 WIFE @I12@
+1 MARR
+2 DATE 1964
+1 CHIL @I20@
+1 CHIL @I21@
+0 @F7@ FAM
+1 HUSB @I9@
+1 WIFE @I13@
+1 MARR
+2 DATE 1956
+1 CHIL @I22@
+0 @F8@ FAM
+1 HUSB @I14@
+1 WIFE @I23@
+1 MARR
+2 DATE 1976
+1 CHIL @I28@
+1 CHIL @I29@
+1 CHIL @I30@
+0 @F9@ FAM
+1 HUSB @I24@
+1 WIFE @I15@
+1 MARR
+2 DATE 1979
+1 CHIL @I31@
+0 @F10@ FAM
+1 HUSB @I16@
+1 WIFE @I25@
+1 MARR
+2 DATE 1982
+1 CHIL @I32@
+0 @F11@ FAM
+1 HUSB @I20@
+1 WIFE @I26@
+1 MARR
+2 DATE 1993
+1 CHIL @I33@
+0 @F12@ FAM
+1 HUSB @I22@
+1 WIFE @I27@
+1 MARR
+2 DATE 1985
+1 CHIL @I34@
+0 @F13@ FAM
+1 HUSB @I28@
+1 WIFE @I35@
+1 MARR
+2 DATE 2006
+1 CHIL @I36@
+1 CHIL @I37@
+0 @F14@ FAM
+1 HUSB @I38@
+1 WIFE @I31@
+1 MARR
+2 DATE 2005
+0 @M1@ OBJE
+1 FILE photos/I01.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Аристарх Кондратьев-Белозерский
+0 @M2@ OBJE
+1 FILE photos/I02.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Евпраксия Кондратьева-Белозерская
+0 @M3@ OBJE
+1 FILE photos/I03.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Ипполит Вознесенский
+0 @M4@ OBJE
+1 FILE photos/I04.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Агриппина Вознесенская
+0 @M5@ OBJE
+1 FILE photos/I05.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Всеволод Кондратьев-Белозерский
+0 @M6@ OBJE
+1 FILE photos/I06.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Ангелина Святополк-Мирская
+0 @M7@ OBJE
+1 FILE photos/I07.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Мстислав Кондратьев-Белозерский
+0 @M8@ OBJE
+1 FILE photos/I08.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Серафима Кондратьева-Белозерская
+0 @M9@ OBJE
+1 FILE photos/I09.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Евграф Вознесенский
+0 @M10@ OBJE
+1 FILE photos/I10.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Вячеслав Святополк-Мирский
+0 @M11@ OBJE
+1 FILE photos/I11.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Людмила Кондратьева-Белозерская
+0 @M12@ OBJE
+1 FILE photos/I12.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Анастасия Кондратьева-Белозерская
+0 @M13@ OBJE
+1 FILE photos/I13.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Евдокия Вознесенская
+0 @M14@ OBJE
+1 FILE photos/I14.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Ярослав Кондратьев-Белозерский
+0 @M15@ OBJE
+1 FILE photos/I15.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Ксения Ржевская-Оболенская
+0 @M16@ OBJE
+1 FILE photos/I16.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Константин Святополк-Мирский
+0 @M17@ OBJE
+1 FILE photos/I17.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Изабелла Святополк-Мирская
+0 @M18@ OBJE
+1 FILE photos/I18.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Ростислав Кондратьев-Белозерский
+0 @M19@ OBJE
+1 FILE photos/I19.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Варвара Кондратьева-Белозерская
+0 @M20@ OBJE
+1 FILE photos/I20.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Святослав Кондратьев-Белозерский
+0 @M21@ OBJE
+1 FILE photos/I21.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Мирослава Кондратьева-Белозерская
+0 @M22@ OBJE
+1 FILE photos/I22.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Феофан Вознесенский
+0 @M23@ OBJE
+1 FILE photos/I23.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Ольга Кондратьева-Белозерская
+0 @M24@ OBJE
+1 FILE photos/I24.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Георгий Ржевский-Оболенский
+0 @M25@ OBJE
+1 FILE photos/I25.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Елизавета Святополк-Мирская
+0 @M26@ OBJE
+1 FILE photos/I26.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Валентина Кондратьева-Белозерская
+0 @M27@ OBJE
+1 FILE photos/I27.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Пелагея Вознесенская
+0 @M28@ OBJE
+1 FILE photos/I28.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Станислав Кондратьев-Белозерский
+0 @M29@ OBJE
+1 FILE photos/I29.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Александра Кондратьева-Белозерская
+0 @M30@ OBJE
+1 FILE photos/I30.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Тимофей Кондратьев-Белозерский
+0 @M31@ OBJE
+1 FILE photos/I31.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Василиса Шуйская-Ростовская
+0 @M32@ OBJE
+1 FILE photos/I32.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Платон Святополк-Мирский
+0 @M33@ OBJE
+1 FILE photos/I33.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Лев Кондратьев-Белозерский
+0 @M34@ OBJE
+1 FILE photos/I34.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Аглая Вознесенская
+0 @M35@ OBJE
+1 FILE photos/I35.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Маргарита Кондратьева-Белозерская
+0 @M36@ OBJE
+1 FILE photos/I36.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Матвей Кондратьев-Белозерский
+0 @M37@ OBJE
+1 FILE photos/I37.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Злата Кондратьева-Белозерская
+0 @M38@ OBJE
+1 FILE photos/I38.jpg
+2 FORM jpg
+3 TYPE photo
+2 TITL Фото Арсений Шуйский-Ростовский
+0 TRLR
